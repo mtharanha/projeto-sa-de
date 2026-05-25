@@ -1,0 +1,37 @@
+[
+{
+"servico":"Mutirão de Catarata",
+"detalhe":"120 vagas disponíveis",
+"valor":"Gratuito"
+},
+
+{
+"servico":"Vacinação Drive-Thru",
+"detalhe":"Atendimento idosos",
+"valor":"Gratuito"
+},
+
+{
+"servico":"Corujão Odontológico",
+"detalhe":"Atendimento noturno",
+"valor":"Gratuito"
+},
+
+{
+"servico":"Consulta Cardiológica",
+"detalhe":"50 vagas semanais",
+"valor":"SUS"
+},
+
+{
+"servico":"Exame Preventivo Feminino",
+"detalhe":"80 vagas",
+"valor":"Gratuito"
+},
+
+{
+"servico":"Triagem Diabetes",
+"detalhe":"100 atendimentos",
+"valor":"Gratuito"
+}
+]

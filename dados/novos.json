@@ -1,0 +1,31 @@
+[
+{
+"nome":"Tomógrafo Digital",
+"description":"Novo equipamento hospitalar para diagnóstico.",
+"imagem":"tomógrafo.jpg"
+},
+
+{
+"nome":"Ambulância UTI",
+"description":"Nova frota para emergências.",
+"imagem":"ambulancia.jpg"
+},
+
+{
+"nome":"Vacina Atualizada",
+"description":"Remessas de vacinas.",
+"imagem":"remessa.jpg"
+},
+
+{
+"nome":"Hospital Regional",
+"description":"Nova unidade inaugurada.",
+"imagem":"hospital regioanl.jpg"
+},
+
+{
+"nome":"Equipamento Ultrassom",
+"description":"Novo aparelho diagnóstico.",
+"imagem":"ultrassom.jpg"
+}
+]

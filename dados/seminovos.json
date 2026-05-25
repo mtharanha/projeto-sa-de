@@ -1,0 +1,49 @@
+[
+{
+"unidade":"UBS Centro",
+
+"positivo":"Boa vacinação",
+
+"negativo":"Falta médicos"
+},
+
+{
+"unidade":"UPA Norte",
+
+"positivo":"Atendimento rápido",
+
+"negativo":"Fila exames"
+},
+
+{
+"unidade":"Hospital Municipal",
+
+"positivo":"Boa estrutura",
+
+"negativo":"Lotação"
+},
+
+{
+"unidade":"UBS Sul",
+
+"positivo":"Equipe acolhedora",
+
+"negativo":"Poucos medicamentos"
+},
+
+{
+"unidade":"UPA Oeste",
+
+"positivo":"Emergência eficiente",
+
+"negativo":"Equipamentos antigos"
+},
+
+{
+"unidade":"Hospital Regional",
+
+"positivo":"UTI moderna",
+
+"negativo":"Demora cirurgias"
+}
+]
